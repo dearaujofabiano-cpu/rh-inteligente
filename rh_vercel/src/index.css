@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-surface-container-highest: #e2e2e2;
+  --color-outline-variant: #c2c6d2;
+  --color-secondary-fixed-dim: #adc7ff;
+  --color-surface-white: #FFFFFF;
+  --color-surface-bright: #f9f9f9;
+  --color-secondary-container: #0070ea;
+  --color-on-tertiary: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-variant: #e2e2e2;
+  --color-primary-container: #004b8d;
+  --color-on-primary-container: #91bdff;
+  --color-on-tertiary-container: #ffa56f;
+  --color-on-secondary-container: #fefcff;
+  --color-primary-fixed-dim: #a6c8ff;
+  --color-on-secondary-fixed-variant: #004493;
+  --color-border-subtle: #D1D5DB;
+  --color-error-container: #ffdad6;
+  --color-inverse-on-surface: #f1f1f1;
+  --color-on-secondary-fixed: #001a41;
+  --color-on-error-container: #93000a;
+  --color-status-success: #10B981;
+  --color-error: #ba1a1a;
+  --color-surface: #f9f9f9;
+  --color-on-tertiary-fixed: #321200;
+  --color-tertiary-container: #7b3700;
+  --color-on-primary-fixed: #001c3a;
+  --color-background: #f9f9f9;
+  --color-secondary: #0059bb;
+  --color-on-tertiary-fixed-variant: #753400;
+  --color-on-secondary: #ffffff;
+  --color-inverse-primary: #a6c8ff;
+  --color-surface-container-high: #e8e8e8;
+  --color-on-error: #ffffff;
+  --color-primary: #003465;
+  --color-surface-tint: #265fa2;
+  --color-surface-container-low: #f3f3f3;
+  --color-ai-accent: #E0F2FE;
+  --color-on-primary: #ffffff;
+  --color-secondary-fixed: #d8e2ff;
+  --color-surface-container: #eeeeee;
+  --color-outline: #727782;
+  --color-on-surface-variant: #424750;
+  --color-on-surface: #1a1c1c;
+  --color-tertiary-fixed: #ffdbc9;
+  --color-on-background: #1a1c1c;
+  --color-on-primary-fixed-variant: #004786;
+  --color-primary-fixed: #d4e3ff;
+  --color-tertiary: #582500;
+  --color-tertiary-fixed-dim: #ffb68c;
+  --color-deep-navy: #003566;
+  --color-surface-dim: #dadada;
+  --color-inverse-surface: #2f3131;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --rounded-lg: 0.25rem;
+  --rounded-xl: 0.5rem;
+  --rounded-full: 0.75rem;
+
+  --spacing-max-width: 1280px;
+  --spacing-gutter: 16px;
+  --spacing-margin-mobile: 16px;
+  --spacing-margin-desktop: 32px;
+  --spacing-unit: 4px;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-sans;
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.active-scale:active {
+  transform: scale(0.98);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+}
